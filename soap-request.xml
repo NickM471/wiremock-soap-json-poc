@@ -1,0 +1,11 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:ns0="http://ws.chpconsulting.com/alfa/thirdparty/v1/thirdparty"
+                  xmlns:thir="http://ws.chpconsulting.com/alfa/thirdparty/v1">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <ns0:listThirdPartysForExternalReference>
+      <thir:externalSystemCode>OMAN</thir:externalSystemCode>
+      <thir:externalId>BT</thir:externalId>
+    </ns0:listThirdPartysForExternalReference>
+  </soapenv:Body>
+</soapenv:Envelope>

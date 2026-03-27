@@ -1,0 +1,8 @@
+target/
+
+# IDE files
+.idea/
+*.iml
+
+# macOS
+.DS_Store
